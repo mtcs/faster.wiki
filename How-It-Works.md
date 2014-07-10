@@ -1,6 +1,3 @@
-How it works
-============
-
 Faster works on distributed datasets called FDDs. These datasets are (or will be) fault tolerant data storages responsible to store data and handle distributed functions. Those functions can be predefined or customized by the user. Next we provide a example of a simple program that uses Faster libraries;
 
 __1. Initialize a context and start workers:__
