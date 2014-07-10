@@ -1,1 +1,1 @@
-Faster
+[[img/Logo.png]]
