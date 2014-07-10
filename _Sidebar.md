@@ -1,3 +1,3 @@
-* [Home](wiki/Home.md)
-* [How it Works](wiki/How_It_Works.md)
-* [Implementation Progress](wiki/Progress.md)
+* [Home](wiki/)
+* [How it Works](wiki/How_It_Works)
+* [Implementation Progress](wiki/Progress)
