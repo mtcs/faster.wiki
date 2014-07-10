@@ -1,6 +1,3 @@
-Implementation Progress:
-=======================
-
 Done
 ----
 
