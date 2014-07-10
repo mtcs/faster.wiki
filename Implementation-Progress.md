@@ -7,7 +7,7 @@ Done
 TODO:
 -----
 
-* Full framework testing automator.
+* Full framework automated testing
 * CoGroup Multiple FDDs (variadic templates?)
 * ByKey Funcitons (mapByKey and reduceByKey)
 * Global Variables (variadic FDD functions)
