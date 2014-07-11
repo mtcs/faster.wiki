@@ -7,19 +7,216 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="300"
-   height="152.36"
+   width="226"
+   height="91.360001"
    id="svg4421"
    version="1.1"
    inkscape:version="0.48.4 r9939"
    sodipodi:docname="Logo.svg"
-   inkscape:export-filename="/home/mtcs/Dropbox/pesquisa/faster.wiki/img/Logo.png"
+   inkscape:export-filename="/home/mtcs/Dropbox/pesquisa/faster/faster.wiki/img/Logo.png"
    inkscape:export-xdpi="200.92999"
    inkscape:export-ydpi="200.92999">
   <defs
-     id="defs4423" />
+     id="defs4423">
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4263"
+       id="linearGradient4269"
+       x1="226.49887"
+       y1="768.79077"
+       x2="301.66138"
+       y2="768.79077"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-218.87782,237.99197)" />
+    <linearGradient
+       id="linearGradient4263">
+      <stop
+         style="stop-color:#ffcf76;stop-opacity:1;"
+         offset="0"
+         id="stop4265" />
+      <stop
+         style="stop-color:#ffdd9f;stop-opacity:1;"
+         offset="1"
+         id="stop4267" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4255"
+       id="linearGradient4261"
+       x1="269.31027"
+       y1="212.94305"
+       x2="403.42847"
+       y2="212.94305"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient4255">
+      <stop
+         style="stop-color:#666666;stop-opacity:1;"
+         offset="0"
+         id="stop4257" />
+      <stop
+         style="stop-color:#b9b9b9;stop-opacity:1;"
+         offset="1"
+         id="stop4259" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4255"
+       id="linearGradient4303"
+       x1="269.31027"
+       y1="212.94305"
+       x2="403.42847"
+       y2="212.94305"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient4305">
+      <stop
+         style="stop-color:#666666;stop-opacity:1;"
+         offset="0"
+         id="stop4307" />
+      <stop
+         style="stop-color:#b9b9b9;stop-opacity:1;"
+         offset="1"
+         id="stop4309" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4255"
+       id="linearGradient4311"
+       x1="269.31027"
+       y1="212.94305"
+       x2="403.42847"
+       y2="212.94305"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient4313">
+      <stop
+         style="stop-color:#666666;stop-opacity:1;"
+         offset="0"
+         id="stop4315" />
+      <stop
+         style="stop-color:#b9b9b9;stop-opacity:1;"
+         offset="1"
+         id="stop4317" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4255"
+       id="linearGradient4319"
+       x1="269.31027"
+       y1="212.94305"
+       x2="403.42847"
+       y2="212.94305"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient4321">
+      <stop
+         style="stop-color:#666666;stop-opacity:1;"
+         offset="0"
+         id="stop4323" />
+      <stop
+         style="stop-color:#b9b9b9;stop-opacity:1;"
+         offset="1"
+         id="stop4325" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4255"
+       id="linearGradient4327"
+       x1="269.31027"
+       y1="212.94305"
+       x2="403.42847"
+       y2="212.94305"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient4329">
+      <stop
+         style="stop-color:#666666;stop-opacity:1;"
+         offset="0"
+         id="stop4331" />
+      <stop
+         style="stop-color:#b9b9b9;stop-opacity:1;"
+         offset="1"
+         id="stop4333" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4255"
+       id="linearGradient4335"
+       x1="269.31027"
+       y1="212.94305"
+       x2="403.42847"
+       y2="212.94305"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient4337">
+      <stop
+         style="stop-color:#666666;stop-opacity:1;"
+         offset="0"
+         id="stop4339" />
+      <stop
+         style="stop-color:#b9b9b9;stop-opacity:1;"
+         offset="1"
+         id="stop4341" />
+    </linearGradient>
+    <linearGradient
+       y2="212.94305"
+       x2="403.42847"
+       y1="212.94305"
+       x1="269.31027"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient4350"
+       xlink:href="#linearGradient4255"
+       inkscape:collect="always" />
+    <linearGradient
+       y2="212.94305"
+       x2="403.42847"
+       y1="212.94305"
+       x1="269.31027"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient4352"
+       xlink:href="#linearGradient4255"
+       inkscape:collect="always" />
+    <linearGradient
+       y2="212.94305"
+       x2="403.42847"
+       y1="212.94305"
+       x1="269.31027"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient4354"
+       xlink:href="#linearGradient4255"
+       inkscape:collect="always" />
+    <linearGradient
+       y2="212.94305"
+       x2="403.42847"
+       y1="212.94305"
+       x1="269.31027"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient4356"
+       xlink:href="#linearGradient4255"
+       inkscape:collect="always" />
+    <linearGradient
+       y2="212.94305"
+       x2="403.42847"
+       y1="212.94305"
+       x1="269.31027"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient4358"
+       xlink:href="#linearGradient4255"
+       inkscape:collect="always" />
+    <linearGradient
+       y2="212.94305"
+       x2="403.42847"
+       y1="212.94305"
+       x1="269.31027"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient4360"
+       xlink:href="#linearGradient4255"
+       inkscape:collect="always" />
+  </defs>
   <sodipodi:namedview
      id="base"
      pagecolor="#ffffff"
@@ -27,14 +224,14 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.98994949"
-     inkscape:cx="146.0951"
-     inkscape:cy="79.546743"
+     inkscape:zoom="2.8"
+     inkscape:cx="110.48936"
+     inkscape:cy="51.0537"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="501"
-     inkscape:window-height="477"
+     inkscape:window-width="963"
+     inkscape:window-height="813"
      inkscape:window-x="0"
      inkscape:window-y="59"
      inkscape:window-maximized="0" />
@@ -54,41 +251,41 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(0,-900.00215)">
-    <path
-       inkscape:connector-curvature="0"
-       style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#ffa600;fill-opacity:1;stroke:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
-       d="m 84.029357,937.50461 c -20.17714,0 -36.531255,16.35411 -36.531255,36.53125 0,10.04131 4.06885,19.14681 10.625005,25.75003 l -1.3125,4.96871 7.4375,0 c 5.70412,3.6849 12.48456,5.8125 19.78125,5.8125 20.177143,0 36.531243,-16.3541 36.531243,-36.53124 0,-7.79818 -2.4315,-15.00484 -6.59375,-20.9375 l 3.125,-11.9375 -17.093743,0 c -4.82261,-2.34628 -10.24467,-3.65625 -15.96875,-3.65625 z m -12.71875,12.4375 -10.25,38.71875 c -2.69452,-4.22635 -4.28125,-9.24168 -4.28125,-14.625 0,-10.44717 5.9002,-19.52079 14.53125,-24.09375 z m 15.15625,3.625 15.562503,0 c 5.68243,4.99423 9.24999,12.30969 9.24999,20.46875 0,15.04879 -12.201203,27.25004 -27.249993,27.25004 -3.42363,0 -6.70002,-0.6284 -9.71875,-1.78131 l 5.75,-21.71873 25.718753,0 3.28125,-12.375 -25.718753,0 3.125,-11.84375 z"
-       id="path3045-3-1-1-6-5-6" />
+     transform="translate(0,-961.00223)">
     <g
-       id="g4042-1-2-0-9"
-       transform="translate(-151.75668,764.78255)"
-       style="fill:#000000;fill-opacity:1;stroke:none">
+       style="fill:#000000;fill-opacity:1;stroke:url(#linearGradient4360);stroke-width:1.39999998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       transform="translate(-188.81597,797.52941)"
+       id="g4243">
       <path
-         d="m 285.1625,217.64226 c -1.75001,1e-5 -3.15019,0.29689 -4.20053,0.89063 -1.03475,0.59376 -1.70764,1.46875 -2.01868,2.625 -0.28585,1.0625 -0.15917,1.89844 0.38004,2.50781 0.559,0.59375 1.47132,0.89063 2.73696,0.89062 1.57811,1e-5 3.05756,-0.56249 4.43835,-1.6875 1.38495,-1.14061 2.30653,-2.56249 2.76473,-4.26562 l 0.25851,-0.96094 -4.35938,0 m 13.67151,-3.16406 -4.029,14.97656 -8.46093,0 1.04666,-3.89062 c -1.55377,1.59375 -3.13256,2.75781 -4.73635,3.49218 -1.59962,0.71875 -3.40724,1.07813 -5.42285,1.07813 -2.71876,0 -4.71742,-0.78906 -5.99599,-2.36719 -1.25876,-1.59375 -1.54765,-3.65624 -0.86668,-6.1875 0.82806,-3.07811 2.49015,-5.33592 4.98625,-6.77344 2.5117,-1.43748 6.03318,-2.15623 10.56444,-2.15625 l 4.94532,0 0.17655,-0.65625 c 0.35726,-1.3281 0.0944,-2.29685 -0.78849,-2.90625 -0.87875,-0.62498 -2.42749,-0.93748 -4.64622,-0.9375 -1.79689,2e-5 -3.5171,0.17971 -5.16065,0.53907 -1.64356,0.35939 -3.22608,0.89845 -4.74755,1.61718 l 1.7213,-6.39843 c 1.91456,-0.43748 3.80753,-0.7656 5.67888,-0.98438 1.87554,-0.23435 3.71956,-0.35154 5.53208,-0.35156 4.73435,2e-5 7.8962,0.93752 9.48557,2.8125 1.60913,1.85939 1.84835,4.89064 0.71766,9.09375"
-         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
-         id="path3047-4-3-91-6-1"
-         inkscape:connector-curvature="0" />
+         inkscape:connector-curvature="0"
+         id="path4245"
+         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:url(#linearGradient4350);stroke-width:1.39999998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
+         d="m 285.1625,217.64226 c -1.75001,1e-5 -3.15019,0.29689 -4.20053,0.89063 -1.03475,0.59376 -1.70764,1.46875 -2.01868,2.625 -0.28585,1.0625 -0.15917,1.89844 0.38004,2.50781 0.559,0.59375 1.47132,0.89063 2.73696,0.89062 1.57811,1e-5 3.05756,-0.56249 4.43835,-1.6875 1.38495,-1.14061 2.30653,-2.56249 2.76473,-4.26562 l 0.25851,-0.96094 -4.35938,0 m 13.67151,-3.16406 -4.029,14.97656 -8.46093,0 1.04666,-3.89062 c -1.55377,1.59375 -3.13256,2.75781 -4.73635,3.49218 -1.59962,0.71875 -3.40724,1.07813 -5.42285,1.07813 -2.71876,0 -4.71742,-0.78906 -5.99599,-2.36719 -1.25876,-1.59375 -1.54765,-3.65624 -0.86668,-6.1875 0.82806,-3.07811 2.49015,-5.33592 4.98625,-6.77344 2.5117,-1.43748 6.03318,-2.15623 10.56444,-2.15625 l 4.94532,0 0.17655,-0.65625 c 0.35726,-1.3281 0.0944,-2.29685 -0.78849,-2.90625 -0.87875,-0.62498 -2.42749,-0.93748 -4.64622,-0.9375 -1.79689,2e-5 -3.5171,0.17971 -5.16065,0.53907 -1.64356,0.35939 -3.22608,0.89845 -4.74755,1.61718 l 1.7213,-6.39843 c 1.91456,-0.43748 3.80753,-0.7656 5.67888,-0.98438 1.87554,-0.23435 3.71956,-0.35154 5.53208,-0.35156 4.73435,2e-5 7.8962,0.93752 9.48557,2.8125 1.60913,1.85939 1.84835,4.89064 0.71766,9.09375" />
       <path
-         d="m 327.33549,204.02507 -1.715,6.375 c -1.59514,-0.74998 -3.17819,-1.31248 -4.74916,-1.6875 -1.57102,-0.37498 -3.09869,-0.56248 -4.58305,-0.5625 -1.59376,2e-5 -2.83591,0.20315 -3.72643,0.60938 -0.87073,0.39064 -1.41748,1.00002 -1.64025,1.82812 -0.18076,0.6719 -0.0304,1.18752 0.45105,1.54688 0.49706,0.35939 1.48028,0.62501 2.94969,0.79687 l 1.41981,0.21094 c 4.14974,0.54689 6.79866,1.44533 7.94679,2.69531 1.14807,1.25001 1.36272,3.21095 0.64396,5.88282 -0.75244,2.79688 -2.34904,4.89844 -4.78983,6.30468 -2.44083,1.40625 -5.70811,2.10938 -9.80184,2.10938 -1.73439,0 -3.49343,-0.14063 -5.27713,-0.42188 -1.77231,-0.26562 -3.56145,-0.67187 -5.36745,-1.21875 l 1.71501,-6.375 c 1.45329,0.81251 3.00028,1.42188 4.641,1.82813 1.65633,0.40625 3.39075,0.60938 5.20326,0.60937 1.64061,1e-5 2.93593,-0.22655 3.88597,-0.67968 0.95001,-0.45312 1.54482,-1.125 1.78443,-2.01563 0.20175,-0.74999 0.0619,-1.30468 -0.41952,-1.66406 -0.46163,-0.37499 -1.51669,-0.66406 -3.16514,-0.86719 l -1.42613,-0.1875 c -3.60828,-0.46874 -5.99218,-1.33593 -7.15169,-2.60156 -1.15952,-1.26561 -1.3925,-3.18749 -0.69893,-5.76563 0.74821,-2.78123 2.25618,-4.84372 4.52394,-6.1875 2.26773,-1.34372 5.37035,-2.0156 9.30787,-2.01562 1.54685,2e-5 3.14033,0.11721 4.78042,0.35156 1.64004,0.2344 3.39283,0.60159 5.25835,1.10156"
-         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
-         id="path3049-9-4-4-5-7"
-         inkscape:connector-curvature="0" />
+         inkscape:connector-curvature="0"
+         id="path4247"
+         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:url(#linearGradient4352);stroke-width:1.39999998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
+         d="m 327.33549,204.02507 -1.715,6.375 c -1.59514,-0.74998 -3.17819,-1.31248 -4.74916,-1.6875 -1.57102,-0.37498 -3.09869,-0.56248 -4.58305,-0.5625 -1.59376,2e-5 -2.83591,0.20315 -3.72643,0.60938 -0.87073,0.39064 -1.41748,1.00002 -1.64025,1.82812 -0.18076,0.6719 -0.0304,1.18752 0.45105,1.54688 0.49706,0.35939 1.48028,0.62501 2.94969,0.79687 l 1.41981,0.21094 c 4.14974,0.54689 6.79866,1.44533 7.94679,2.69531 1.14807,1.25001 1.36272,3.21095 0.64396,5.88282 -0.75244,2.79688 -2.34904,4.89844 -4.78983,6.30468 -2.44083,1.40625 -5.70811,2.10938 -9.80184,2.10938 -1.73439,0 -3.49343,-0.14063 -5.27713,-0.42188 -1.77231,-0.26562 -3.56145,-0.67187 -5.36745,-1.21875 l 1.71501,-6.375 c 1.45329,0.81251 3.00028,1.42188 4.641,1.82813 1.65633,0.40625 3.39075,0.60938 5.20326,0.60937 1.64061,1e-5 2.93593,-0.22655 3.88597,-0.67968 0.95001,-0.45312 1.54482,-1.125 1.78443,-2.01563 0.20175,-0.74999 0.0619,-1.30468 -0.41952,-1.66406 -0.46163,-0.37499 -1.51669,-0.66406 -3.16514,-0.86719 l -1.42613,-0.1875 c -3.60828,-0.46874 -5.99218,-1.33593 -7.15169,-2.60156 -1.15952,-1.26561 -1.3925,-3.18749 -0.69893,-5.76563 0.74821,-2.78123 2.25618,-4.84372 4.52394,-6.1875 2.26773,-1.34372 5.37035,-2.0156 9.30787,-2.01562 1.54685,2e-5 3.14033,0.11721 4.78042,0.35156 1.64004,0.2344 3.39283,0.60159 5.25835,1.10156" />
       <path
-         d="m 344.14121,195.75164 -2.00504,7.45312 8.64844,0 -1.61412,6 -8.64844,0 -2.99495,11.13281 c -0.32788,1.21876 -0.30847,2.04688 0.0582,2.48438 0.37087,0.42188 1.27505,0.63282 2.71257,0.63281 l 4.3125,0 -1.61412,6 -7.19531,0 c -3.31251,0 -5.47912,-0.6875 -6.49983,-2.0625 -1.00091,-1.39062 -1.05579,-3.74218 -0.16465,-7.05469 l 2.99495,-11.13281 -4.17188,0 1.61412,-6 4.17188,0 2.00504,-7.45312 8.39062,0"
-         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
-         id="path3051-7-2-0-1-1"
-         inkscape:connector-curvature="0" />
+         inkscape:connector-curvature="0"
+         id="path4249"
+         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:url(#linearGradient4354);stroke-width:1.39999998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
+         d="m 344.14121,195.75164 -2.00504,7.45312 8.64844,0 -1.61412,6 -8.64844,0 -2.99495,11.13281 c -0.32788,1.21876 -0.30847,2.04688 0.0582,2.48438 0.37087,0.42188 1.27505,0.63282 2.71257,0.63281 l 4.3125,0 -1.61412,6 -7.19531,0 c -3.31251,0 -5.47912,-0.6875 -6.49983,-2.0625 -1.00091,-1.39062 -1.05579,-3.74218 -0.16465,-7.05469 l 2.99495,-11.13281 -4.17188,0 1.61412,-6 4.17188,0 2.00504,-7.45312 8.39062,0" />
       <path
-         d="m 375.96201,216.25945 -0.64313,2.39062 -19.61719,0 c -0.32652,1.96876 -0.0128,3.44532 0.94115,4.42969 0.95391,0.98438 2.52462,1.47657 4.71214,1.47656 1.76561,1e-5 3.63965,-0.2578 5.62213,-0.77343 2.00227,-0.53125 4.12289,-1.32812 6.36188,-2.39063 l -1.74023,6.46875 c -2.18616,0.75 -4.32186,1.3125 -6.40709,1.6875 -2.08948,0.39062 -4.1264,0.58594 -6.11076,0.58594 -4.75001,0 -8.12165,-1.20313 -10.11493,-3.60938 -1.97348,-2.42187 -2.37384,-5.81249 -1.20106,-10.17187 1.15172,-4.28124 3.34662,-7.64842 6.5847,-10.10156 3.25367,-2.4531 7.14614,-3.67967 11.67741,-3.67969 4.12497,2e-5 7.08767,1.24221 8.88811,3.72656 1.81599,2.4844 2.16495,5.8047 1.04687,9.96094 m -7.87469,-2.78906 c 0.42873,-1.59374 0.30466,-2.87499 -0.3722,-3.84375 -0.65708,-0.98436 -1.73561,-1.47655 -3.23559,-1.47657 -1.62502,2e-5 -3.06934,0.46096 -4.33294,1.38282 -1.25945,0.90626 -2.24535,2.21876 -2.95771,3.9375 l 10.89844,0"
-         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
-         id="path3053-3-4-8-1-3"
-         inkscape:connector-curvature="0" />
+         inkscape:connector-curvature="0"
+         id="path4251"
+         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:url(#linearGradient4356);stroke-width:1.39999998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
+         d="m 375.96201,216.25945 -0.64313,2.39062 -19.61719,0 c -0.32652,1.96876 -0.0128,3.44532 0.94115,4.42969 0.95391,0.98438 2.52462,1.47657 4.71214,1.47656 1.76561,1e-5 3.63965,-0.2578 5.62213,-0.77343 2.00227,-0.53125 4.12289,-1.32812 6.36188,-2.39063 l -1.74023,6.46875 c -2.18616,0.75 -4.32186,1.3125 -6.40709,1.6875 -2.08948,0.39062 -4.1264,0.58594 -6.11076,0.58594 -4.75001,0 -8.12165,-1.20313 -10.11493,-3.60938 -1.97348,-2.42187 -2.37384,-5.81249 -1.20106,-10.17187 1.15172,-4.28124 3.34662,-7.64842 6.5847,-10.10156 3.25367,-2.4531 7.14614,-3.67967 11.67741,-3.67969 4.12497,2e-5 7.08767,1.24221 8.88811,3.72656 1.81599,2.4844 2.16495,5.8047 1.04687,9.96094 m -7.87469,-2.78906 c 0.42873,-1.59374 0.30466,-2.87499 -0.3722,-3.84375 -0.65708,-0.98436 -1.73561,-1.47655 -3.23559,-1.47657 -1.62502,2e-5 -3.06934,0.46096 -4.33294,1.38282 -1.25945,0.90626 -2.24535,2.21876 -2.95771,3.9375 l 10.89844,0" />
       <path
-         d="m 400.70904,210.3532 c -0.64192,-0.34373 -1.30905,-0.59373 -2.00136,-0.75 -0.67254,-0.17186 -1.37598,-0.25779 -2.11033,-0.25781 -2.15627,2e-5 -4.00739,0.69533 -5.55335,2.08593 -1.52617,1.37502 -2.63602,3.35158 -3.32958,5.92969 l -3.25346,12.09375 -8.39063,0 7.06178,-26.25 8.39063,0 -1.16015,4.3125 c 1.54048,-1.71873 3.11114,-2.96873 4.71195,-3.75 1.6206,-0.79685 3.40747,-1.19529 5.36063,-1.19531 0.28122,2e-5 0.5817,0.0157 0.90145,0.0469 0.32389,0.0156 0.78784,0.0625 1.39186,0.14062 l -2.01947,7.59375"
-         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
-         id="path3055-4-2-73-2-8"
-         inkscape:connector-curvature="0" />
+         inkscape:connector-curvature="0"
+         id="path4253"
+         style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:url(#linearGradient4358);stroke-width:1.39999998;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
+         d="m 400.70904,210.3532 c -0.64192,-0.34373 -1.30905,-0.59373 -2.00136,-0.75 -0.67254,-0.17186 -1.37598,-0.25779 -2.11033,-0.25781 -2.15627,2e-5 -4.00739,0.69533 -5.55335,2.08593 -1.52617,1.37502 -2.63602,3.35158 -3.32958,5.92969 l -3.25346,12.09375 -8.39063,0 7.06178,-26.25 8.39063,0 -1.16015,4.3125 c 1.54048,-1.71873 3.11114,-2.96873 4.71195,-3.75 1.6206,-0.79685 3.40747,-1.19529 5.36063,-1.19531 0.28122,2e-5 0.5817,0.0157 0.90145,0.0469 0.32389,0.0156 0.78784,0.0625 1.39186,0.14062 l -2.01947,7.59375" />
     </g>
+    <path
+       id="path4241"
+       d="m 45.202301,970.25148 c -20.17714,0 -36.5312504,16.35411 -36.5312504,36.53122 0,10.0413 4.0688504,19.1468 10.6250004,25.75 l -1.3125,4.9687 7.4375,0 c 5.70412,3.6849 12.48456,5.8125 19.78125,5.8125 20.17714,0 36.53125,-16.3541 36.53125,-36.5312 0,-7.79816 -2.4315,-15.00481 -6.59375,-20.93747 l 3.125,-11.9375 -17.09375,0 c -4.82261,-2.34628 -10.24467,-3.65625 -15.96875,-3.65625 z m -12.71875,12.4375 -10.25,38.71872 c -2.69452,-4.2264 -4.28125,-9.2417 -4.28125,-14.625 0,-10.44714 5.9002,-19.52076 14.53125,-24.09372 z m 15.15625,3.625 15.5625,0 c 5.68243,4.99423 9.25,12.30966 9.25,20.46872 0,15.0488 -12.20121,27.25 -27.25,27.25 -3.42363,0 -6.70002,-0.6284 -9.71875,-1.7813 l 5.75,-21.7187 25.71875,0 3.28125,-12.37496 -25.71875,0 3.125,-11.84376 z"
+       style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:-2.66999936px;word-spacing:0px;fill:#ffa600;fill-opacity:1;stroke:url(#linearGradient4269);stroke-width:2.0999999;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:KacstArt;-inkscape-font-specification:KacstArt Bold"
+       inkscape:connector-curvature="0" />
   </g>
 </svg>
