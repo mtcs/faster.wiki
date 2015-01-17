@@ -12,7 +12,7 @@ The available types for T and K are:
 
 In order to transform a FDD into a indexedFdd, the programmer can use any map function available. Although, to crate groupedFdds, the cogroup function must be used.  Here is an example of how a FDD can be transformed into an indexedFdd.
 
-```
+```cpp
 pair<int,int> myMap (string v){
 	return make_pair(atoi(v), v.length());
 }
