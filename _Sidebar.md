@@ -5,6 +5,6 @@
 * [Programming Basics](/mtcs/faster/wiki/Basics)
 * [FDD Types](/mtcs/faster/wiki/FDD-Types)
 * [FDD Functions](/mtcs/faster/wiki/FDD-Functions)
-* [Memmory Model](/mtcs/faster/wiki/Memmory-Model)
+* [Memory Model](/mtcs/faster/wiki/Memory-Model)
 * [Examples](/mtcs/faster/wiki/Examples)
 * [Implementation Progress](/mtcs/faster/wiki/Implementation-Progress)
