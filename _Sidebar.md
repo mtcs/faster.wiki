@@ -1,6 +1,6 @@
 * [Home](/mtcs/faster/wiki/home)
-* [Getting Started](/mtcs/faster/wiki/Getting-Started)
-* [Install](/mtcs/faster/wiki/Install)
+* [Installing](/mtcs/faster/wiki/Installing)
 * [Running](/mtcs/faster/wiki/Running)
 * [Programming Basics](/mtcs/faster/wiki/Basics)
+* [Getting Started](/mtcs/faster/wiki/Getting-Started)
 * [Implementation Progress](/mtcs/faster/wiki/Implementation-Progress)
