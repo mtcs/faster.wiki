@@ -12,8 +12,7 @@
 * [FDD Functions](/mtcs/faster/wiki/FDD-Functions)
 * [Memory Model](/mtcs/faster/wiki/Memory-Model)
 * [Examples](/mtcs/faster/wiki/Examples)
-
-[Latest Refference Documentation](http://mtcs.github.io/faster/doc/latest/html/)
+* [Latest Refference Documentation](http://mtcs.github.io/faster/doc/latest/html/)
 
 #### Development
 * [Performance Tests](/mtcs/faster/wiki/Performance-Tests)
