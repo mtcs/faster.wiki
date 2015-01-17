@@ -6,54 +6,14 @@ The Data flow usually comprises of:
 * Apply Function(s)
 * Output Result
 
+Data Input
+----------
 
-FDD Types
----------
+Data can be inserted into a FDD dataset from memmory of from file.
 
-There are tree types of FDDs:
+Data Output
+-----------
 
-* Basic datasets (FDD<T>) with T = int, long, float, double, vector or string
-* Indexed datasets (indexedFdd<K,T>): with K = int, long, float, double or string and T = int, long, float, double, vector or string
-* Grouped FDD (groupedFdd<K>): with K = int, long, float, double or string
+When your programm is done processing data there is two options: collect the data from a FDD or write it to the file system.
 
-
-FDD Functions
--------------
-
-* map (n -> n)
-* flatMap (n -> m)
-* bulkMap (n -> n)
-* bulkFlatMap (n -> m)
-* reduce (n -> 1)
-* bulkReduce (n -> 1)
-* update (n)
-
-Also available on idexed FDDs:
-
-* MapByKey (n -> nk)
-* flatMapByKey (n -> m)
-* updateByKey (nk)
-* groupByKey
-* cogroup
-
-
-Memory Model
-------------
-
-When a function is applied to a dataset, a new dataset is generated and the source dataset is and discarded. If the programmer wishes to use a dataset more than one, he needs to cache it calling the cache() function. The exceptions are all update functions, they do not discard any dataset.
-
-Examples of data automatic distruction:
-
-`
-auto data = FDD<int>("fileInput.txt");
-auto processedData = data->map(&myMap);
-`
-
-Examples of data reutilization:
-
-`
-auto data = FDD<int>("fileInput.txt").cache();
-auto processedData = data->map(&myMap);
-auto otherData = data->flatMap(&myFlatMap);
-`
 
